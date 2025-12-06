@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<style>
+      /* Products */
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  width: 90%;
+  margin: 120px auto 50px auto;
+}
+  .box {
+  background-color: #fbffff;
+  border-radius: 8px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+.box:hover {  background-color: #262626;color: #fbffff; }
+
+.boxx {
+  background-color: #fbffff;
+  border-radius: 8px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+.boxx:hover { transform: translateY(-5px); }
+
+.img-box {
+  width: 100%;
+  height: 320px;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+.img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  transition: transform 0.3s ease;
+}
+.img-box img:hover { transform: scale(1.05); }
+
+button{
+  border-radius: 20px;
+  background-color: black;
+  color: white;
+}
+  
+    /* Footer */
+    .footer {
+      text-align: center;
+      padding: 40px 20px;
+      font-size: 0.9rem;
+      background: #222;
+      color: #eee;
+    }
+    .footer a { color: #eee; text-decoration: none; margin: 0 10px; }
+
+
+</style>
+<body>
+         <!-- navbar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <img style="height: 70px;width: 90px;margin-left: 30px;" src="/images/imagess.png" alt="">
+        <div class="container-fluid">
+
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div style="font-size: 20px;font-weight: 400;margin-left: 500px;" class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+              <li style="margin-right: 30px;" class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">products</a>
+              </li>
+              <li style="margin-right: 30px;" class="nav-item">
+                <a class="nav-link" href="#">About us</a>
+              </li>
+              <li style="margin-right: 30px;" class="nav-item">
+                <a class="nav-link" href="#">Contact us</a>
+              </li>
+
+            </ul>
+          </div>
+        </div>
+      </nav>
+         <!--/ navbar -->
+
+          <!-- carousel -->
+          <div id="carouselExampleIndicators" class="carousel slide">
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+              <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+              <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="/images/banner-8.jpg" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item">
+                <img src="/images/banner-9.jpg" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item">
+                <img src="/images/banner-10.jpg" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item">
+                <img src="/images/banner-11.jpg" class="d-block w-100" alt="...">
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+                    <!-- /carousel -->
+
+                    <!-- top selling -->
+                      <br>
+    <br>
+  <h1 style="display: flex;justify-content: center;color: rgb(226, 120, 81);font-size: 50px;">New Arrivals</h1>
+  <hr>
+  <!-- Products -->
+<div class="container">
+  <div class="box">
+    <a href="#"><div class="img-box"><img src="https://garmentstore.netlify.app/images/p-s-39.jpg" alt="Product 1"></div></a>
+    <div class="bottom">
+      <p>Printed | Cotton</p>
+      <h2>Rs 1199</h2>
+      <button>Add to Cart</button>
+    </div>
+  </div>
+
+  <div class="box">
+    <a href="#"><div class="img-box"><img src="https://garmentstore.netlify.app/images/h-p-5.jpg" alt="Product 2"></div></a>
+    <div class="bottom">
+      <p>Printed | Cotton Suit</p>
+      <h2>Rs 1499</h2>
+      <button>Add to Cart</button>
+    </div>
+  </div>
+
+     <div class="box">
+     <a href="#"><div class="img-box"><img src="https://garmentstore.netlify.app/images/h-p-2.jpg" alt="Product 4"></div></a>
+    <div class="bottom">
+      <p>Self Jaquard Kurta</p>
+      <h2>Rs 1199</h2>
+      <button>Add to Cart</button>
+    </div>
+  </div>
+
+<div class="box">
+    <a href="#"><div class="img-box"><img src="https://garmentstore.netlify.app/images/H-p-17.jpg" alt="Product 1"></div></a>
+    <div class="bottom">
+      <p>Embrioded Raw Silk Shirt</p>
+      <h2>Rs 1299</h2>
+      <button>Add to Cart</button>
+    </div>
+  </div>
+
+
+      <div class="box">
+     <a href="#"><div class="img-box"><img src="https://garmentstore.netlify.app/images/p-s-50.jpg" alt="Product 4"></div></a>
+    <div class="bottom">
+      <p>2 Piece Printed Lawn Suit</p>
+      <h2>Rs 1199</h2>
+      <button>Add to Cart</button>
+    </div>
+  </div>
+
+  <div class="box">
+    <a href="#"><div class="img-box"><img src="https://garmentstore.netlify.app/images/p-s-22.jpg" alt="Product 3"></div></a>
+    <div class="bottom">
+      <p>3 Piece Printed Lawn Suit</p>
+      <h2>Rs 1799</h2>
+      <button>Add to Cart</button>
+    </div>
+  </div>
+</div>
+    <br>
+    <!-- /top selling -->
+
+                    <!-- footer -->
+  <footer class="footer">
+    <p>Customer Care • Shipping & Handling • Privacy Policy • Terms of Use</p>
+    <p>Address: Aptech Computer Education Garden Center, Pakistan | Email: aptech@gmail.com | Phone: +92-331-3689607</p>
+    <p>Follow Us: [Facebook] [Instagram] [Twitter]</p>
+  </footer>
+
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
